@@ -1,0 +1,95 @@
+{
+  "resource_id": "40700927-e6da-4d6d-ba1a-d0abc33c61da",
+  "title": "Rainfall in South Peninsula (10 subdivisions) and its departure from normal for Monsoon Session (June-Sept) from 1901 to 2015",
+  "description": "This API provides historical monsoon rainfall data for the South Peninsula of India, covering 10 subdivisions from 1901 to 2015. Users can access actual monthly (June-September) and seasonal (June-September) rainfall figures, along with their percentage departure from normal. Data can be filtered by specific months like `actual_rainfall__aug` or the full monsoon season `actual_rainfall__jun_sept`.",
+  "domain": "climate",
+  "org": "",
+  "date_created": "2022-12-09T12:31:36+00:00",
+  "date_updated": "2022-12-09T16:59:31+00:00",
+  "filter_mapping": {
+    "year": "year"
+  },
+  "filters": {
+    "_": {},
+    "actual_rainfall__aug": {},
+    "actual_rainfall__jul": {},
+    "actual_rainfall__jun": {},
+    "actual_rainfall__jun_sept": {},
+    "actual_rainfall__sept": {},
+    "departure_percentage__aug": {},
+    "departure_percentage__jul": {},
+    "departure_percentage__jun": {},
+    "departure_percentage__jun_sept": {},
+    "departure_percentage__sep": {},
+    "year": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "climate"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": false,
+    "has_temporal_filter": true,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "year": 1901,
+      "actual_rainfall__jun": 155.8,
+      "actual_rainfall__jul": 191.5,
+      "actual_rainfall__aug": 138.4,
+      "actual_rainfall__sept": 137.1,
+      "actual_rainfall__jun_sept": 622.9,
+      "departure_percentage__jun": -1.7,
+      "departure_percentage__jul": -10.1,
+      "departure_percentage__aug": -18.5,
+      "departure_percentage__sep": -15.1,
+      "departure_percentage__jun_sept": -11.4,
+      "_": "NA"
+    },
+    {
+      "year": 1902,
+      "actual_rainfall__jun": 118.9,
+      "actual_rainfall__jul": 214.4,
+      "actual_rainfall__aug": 159.7,
+      "actual_rainfall__sept": 193.7,
+      "actual_rainfall__jun_sept": 686.7,
+      "departure_percentage__jun": -25.3,
+      "departure_percentage__jul": 0.2,
+      "departure_percentage__aug": -6.2,
+      "departure_percentage__sep": 19.9,
+      "departure_percentage__jun_sept": -2.6,
+      "_": "NA"
+    },
+    {
+      "year": 1903,
+      "actual_rainfall__jun": 141,
+      "actual_rainfall__jul": 300.2,
+      "actual_rainfall__aug": 206.2,
+      "actual_rainfall__sept": 212.5,
+      "actual_rainfall__jun_sept": 859.9,
+      "departure_percentage__jun": -12,
+      "departure_percentage__jul": 39.6,
+      "departure_percentage__aug": 20.7,
+      "departure_percentage__sep": 31.3,
+      "departure_percentage__jun_sept": 21.5,
+      "_": "NA"
+    }
+  ],
+  "api_filters": [
+    "_",
+    "actual_rainfall__aug",
+    "actual_rainfall__jul",
+    "actual_rainfall__jun",
+    "actual_rainfall__jun_sept",
+    "actual_rainfall__sept",
+    "departure_percentage__aug",
+    "departure_percentage__jul",
+    "departure_percentage__jun",
+    "departure_percentage__jun_sept",
+    "departure_percentage__sep",
+    "year"
+  ]
+}

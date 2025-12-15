@@ -1,0 +1,86 @@
+{
+  "resource_id": "93170d01-618b-42dc-967b-30181a69a31c",
+  "title": "Total budget and expenditure of State Agricultural Universities",
+  "description": "This API provides annual data on total budget allocations and expenditures for State Agricultural Universities across India. Users can filter by specific states, academic years, and various funding sources, including state, ICAR, and other allocations or expenditures. It offers a comprehensive financial overview of agricultural education and research institutions at a granular level.",
+  "domain": "agriculture",
+  "org": "",
+  "date_created": "2017-08-28T10:56:09+00:00",
+  "date_updated": "2018-11-29T23:51:36+00:00",
+  "filter_mapping": {},
+  "filters": {
+    "_icar_allocation": {},
+    "_icar_expenditure": {},
+    "_other_sources_expenditure": {},
+    "_state_expenditure": {},
+    "_total_allocation": {},
+    "_total_expenditure": {},
+    "_year": {},
+    "agricultural_university": {},
+    "other_sources_allocation": {},
+    "state_allocation": {},
+    "states": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": false,
+    "has_temporal_filter": false,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "states": "Andhra Pradesh",
+      "agricultural_university": "Acharya N.G. Ranga Agricultural University, Hyderabad",
+      "_year": "2010-11",
+      "state_allocation": "2632",
+      "_state_expenditure": "2698.12",
+      "_icar_allocation": "421.08",
+      "_icar_expenditure": "536.68",
+      "other_sources_allocation": "248.5",
+      "_other_sources_expenditure": "118.01",
+      "_total_allocation": "3301.58",
+      "_total_expenditure": "3352.81"
+    },
+    {
+      "states": "Andhra Pradesh",
+      "agricultural_university": "Acharya N.G. Ranga Agricultural University, Hyderabad",
+      "_year": "2011-12",
+      "state_allocation": "2878.5",
+      "_state_expenditure": "3352.6",
+      "_icar_allocation": "548.11",
+      "_icar_expenditure": "583.57",
+      "other_sources_allocation": "302.67",
+      "_other_sources_expenditure": "128.05",
+      "_total_allocation": "3729.29",
+      "_total_expenditure": "4064.22"
+    },
+    {
+      "states": "Andhra Pradesh",
+      "agricultural_university": "Acharya N.G. Ranga Agricultural University, Hyderabad",
+      "_year": "2012-13",
+      "state_allocation": "3199.5",
+      "_state_expenditure": "The expenditure is under compilation and budget accounts are yet to be finalized,",
+      "_icar_allocation": "362.46",
+      "_icar_expenditure": "The expenditure is under compilation and budget accounts are yet to be finalized,",
+      "other_sources_allocation": "250.14",
+      "_other_sources_expenditure": "The expenditure is under compilation and budget accounts are yet to be finalized,",
+      "_total_allocation": "3812.1",
+      "_total_expenditure": "The expenditure is under compilation and budget accounts are yet to be finalized,"
+    }
+  ],
+  "api_filters": [
+    "_icar_allocation",
+    "_icar_expenditure",
+    "_other_sources_expenditure",
+    "_state_expenditure",
+    "_total_allocation",
+    "_total_expenditure",
+    "_year",
+    "agricultural_university",
+    "other_sources_allocation",
+    "state_allocation",
+    "states"
+  ]
+}

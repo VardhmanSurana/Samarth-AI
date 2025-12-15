@@ -1,0 +1,90 @@
+{
+  "resource_id": "a3e68398-a99f-41ba-b57d-df8a4d884e6b",
+  "title": "Rainfall in Central India (10 subdivision) and its departure from normal for Monsoon Session (June-Sept) from 1901 to 2016",
+  "description": "This API provides historical monsoon rainfall data for 10 subdivisions across Central India, covering the June-September period from 1901 to 2016. It includes actual monthly and seasonal rainfall measurements, alongside their percentage departure from normal. Users can query this data, filtering by specific monsoon months (June, July, August, September) or the full June-September season.",
+  "domain": "climate",
+  "org": "",
+  "date_created": "2021-05-25T07:22:48+00:00",
+  "date_updated": "2021-05-28T12:14:47+00:00",
+  "filter_mapping": {
+    "year": "year"
+  },
+  "filters": {
+    "actual_rainfall__aug": {},
+    "actual_rainfall__jul": {},
+    "actual_rainfall__jun": {},
+    "actual_rainfall__jun_sept": {},
+    "actual_rainfall__sept": {},
+    "departure_percentage__aug": {},
+    "departure_percentage__jul": {},
+    "departure_percentage__jun": {},
+    "departure_percentage__jun_sept": {},
+    "departure_percentage__sep": {},
+    "year": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "climate"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": false,
+    "has_temporal_filter": true,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "year": 1901,
+      "actual_rainfall__jun": 99.3,
+      "actual_rainfall__jul": 295.4,
+      "actual_rainfall__aug": 354.8,
+      "actual_rainfall__sept": 113.8,
+      "actual_rainfall__jun_sept": 863.3,
+      "departure_percentage__jun": -39.6,
+      "departure_percentage__jul": -16,
+      "departure_percentage__aug": 26.4,
+      "departure_percentage__sep": -38.5,
+      "departure_percentage__jun_sept": -12.1
+    },
+    {
+      "year": 1902,
+      "actual_rainfall__jun": 62.3,
+      "actual_rainfall__jul": 334.2,
+      "actual_rainfall__aug": 237.6,
+      "actual_rainfall__sept": 216,
+      "actual_rainfall__jun_sept": 850,
+      "departure_percentage__jun": -62.4,
+      "departure_percentage__jul": -4.8,
+      "departure_percentage__aug": -15.1,
+      "departure_percentage__sep": 16.8,
+      "departure_percentage__jun_sept": -13.4
+    },
+    {
+      "year": 1903,
+      "actual_rainfall__jun": 96.2,
+      "actual_rainfall__jul": 392.7,
+      "actual_rainfall__aug": 286.6,
+      "actual_rainfall__sept": 211.5,
+      "actual_rainfall__jun_sept": 987.1,
+      "departure_percentage__jun": -42.7,
+      "departure_percentage__jul": 11,
+      "departure_percentage__aug": 2.1,
+      "departure_percentage__sep": 13.1,
+      "departure_percentage__jun_sept": -0.3
+    }
+  ],
+  "api_filters": [
+    "actual_rainfall__aug",
+    "actual_rainfall__jul",
+    "actual_rainfall__jun",
+    "actual_rainfall__jun_sept",
+    "actual_rainfall__sept",
+    "departure_percentage__aug",
+    "departure_percentage__jul",
+    "departure_percentage__jun",
+    "departure_percentage__jun_sept",
+    "departure_percentage__sep",
+    "year"
+  ]
+}

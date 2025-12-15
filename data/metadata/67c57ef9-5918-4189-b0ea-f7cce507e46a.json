@@ -1,0 +1,65 @@
+{
+  "resource_id": "67c57ef9-5918-4189-b0ea-f7cce507e46a",
+  "title": "Rainfall in North East India and its departure from normal for Monsoon Session from 1901 to 2019",
+  "description": "This API provides historical monsoon rainfall data for North East India, detailing monthly (June, July, August, September) and seasonal (June-September) totals from 1901 to 2019. Users can access these rainfall figures, which are also contextualized by their departure from normal, for specific months or the entire monsoon period.",
+  "domain": "climate",
+  "org": "",
+  "date_created": "2021-05-24T11:13:16+00:00",
+  "date_updated": "2021-05-24T11:13:33+00:00",
+  "filter_mapping": {
+    "year": "year"
+  },
+  "filters": {
+    "aug": {},
+    "jul": {},
+    "jun": {},
+    "jun_sept": {},
+    "sep": {},
+    "year": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "climate"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": false,
+    "has_temporal_filter": true,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "year": 1901,
+      "jun": 271.2,
+      "jul": 331.1,
+      "aug": 404,
+      "sep": 258.9,
+      "jun_sept": 1265.2
+    },
+    {
+      "year": 1902,
+      "jun": 312.6,
+      "jul": 438.2,
+      "aug": 337.7,
+      "sep": 372.9,
+      "jun_sept": 1461.4
+    },
+    {
+      "year": 1903,
+      "jun": 345.8,
+      "jul": 249.4,
+      "aug": 411.8,
+      "sep": 273.7,
+      "jun_sept": 1280.7
+    }
+  ],
+  "api_filters": [
+    "aug",
+    "jul",
+    "jun",
+    "jun_sept",
+    "sep",
+    "year"
+  ]
+}

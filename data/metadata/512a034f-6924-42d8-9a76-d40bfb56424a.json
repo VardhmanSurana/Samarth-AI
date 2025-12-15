@@ -1,0 +1,73 @@
+{
+  "resource_id": "512a034f-6924-42d8-9a76-d40bfb56424a",
+  "title": "Source Wise Irrigated Area Under Land Use Statistics (LUS)",
+  "description": "This API provides detailed statistics on the irrigated area (in hectares) under land use across India, categorized by the specific irrigation source used. Users can query this data by state, district, and year, enabling granular analysis of agricultural infrastructure and production trends at various administrative levels.",
+  "domain": "agriculture",
+  "org": "",
+  "date_created": "2017-05-29T15:26:55+00:00",
+  "date_updated": "2018-05-25T13:03:49+00:00",
+  "filter_mapping": {
+    "state": "state",
+    "district": "district",
+    "year": "year"
+  },
+  "filters": {
+    "district": {},
+    "id": {},
+    "irrigatedareainha": {},
+    "irrigationsource": {},
+    "state": {},
+    "timestamp_": {},
+    "year": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "production",
+      "agriculture_infrastructure"
+    ],
+    "has_state_filter": true,
+    "has_district_filter": true,
+    "has_crop_filter": false,
+    "has_temporal_filter": true,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "id": "1",
+      "timestamp_": "2016-02-25T14:33:23Z",
+      "state": "ANDAMANNICOBARISLANDS",
+      "district": "A & N Islands",
+      "year": "2006",
+      "irrigationsource": "Gross_Othersources",
+      "irrigatedareainha": "26"
+    },
+    {
+      "id": "2",
+      "timestamp_": "2016-02-25T14:33:23Z",
+      "state": "ANDAMANNICOBARISLANDS",
+      "district": "A & N Islands",
+      "year": "2006",
+      "irrigationsource": "Net_Othersources",
+      "irrigatedareainha": "26"
+    },
+    {
+      "id": "3",
+      "timestamp_": "2016-02-25T14:33:23Z",
+      "state": "ANDAMANNICOBARISLANDS",
+      "district": "A & N Islands",
+      "year": "2007",
+      "irrigationsource": "Gross_Othersources",
+      "irrigatedareainha": "54"
+    }
+  ],
+  "api_filters": [
+    "district",
+    "id",
+    "irrigatedareainha",
+    "irrigationsource",
+    "state",
+    "timestamp_",
+    "year"
+  ]
+}

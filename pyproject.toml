@@ -1,0 +1,36 @@
+[project]
+name = "samarth"
+version = "0.1.0"
+description = "An intelligent Q&A system for Indian agricultural and climate data using a 3-Agent Architecture."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datagovindia",
+    "pandas",
+    "langchain",
+    "langchain-community",
+    "langgraph",
+    "langchain-core",
+    "python-dotenv",
+    "langchain-chroma",
+    "sentence-transformers",
+    "fastparquet",
+    "pyarrow",
+    "tqdm",
+    "requests",
+    "fuzzywuzzy",
+    "rank-bm25",
+    "streamlit",
+    "pydantic",
+    "openai",
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic-settings",
+    "redis",
+    "slowapi",
+    "gunicorn"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

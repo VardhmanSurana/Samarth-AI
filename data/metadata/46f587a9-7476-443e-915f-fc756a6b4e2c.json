@@ -1,0 +1,80 @@
+{
+  "resource_id": "46f587a9-7476-443e-915f-fc756a6b4e2c",
+  "title": "List of certified varieties of horticultural crops",
+  "description": "This API provides data on certified varieties of horticultural crops across India. It offers information for each crop from 2002 to 2009, with the ability to filter results by specific years between 2002 and 2006.",
+  "domain": "agriculture",
+  "org": "",
+  "date_created": "2025-10-10T07:57:05+00:00",
+  "date_updated": "2025-10-10T07:57:05+00:00",
+  "filter_mapping": {
+    "crop": "name_of_crop"
+  },
+  "filters": {
+    "_2002": {},
+    "_2003": {},
+    "_2004": {},
+    "_2005": {},
+    "_2006": {},
+    "_2007": {},
+    "_2008": {},
+    "_2009": {},
+    "name_of_crop": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "production"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": true,
+    "has_temporal_filter": false,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "name_of_crop": "Potato",
+      "_2002": "NA",
+      "_2003": "NA",
+      "_2004": "NA",
+      "_2005": 0,
+      "_2006": "NA",
+      "_2007": "NA",
+      "_2008": 0,
+      "_2009": 0
+    },
+    {
+      "name_of_crop": "Vegetable crops",
+      "_2002": "NA",
+      "_2003": 0,
+      "_2004": 0,
+      "_2005": 0,
+      "_2006": "NA",
+      "_2007": 0,
+      "_2008": 0,
+      "_2009": 0
+    },
+    {
+      "name_of_crop": "Cashew-nut",
+      "_2002": "NA",
+      "_2003": "NA",
+      "_2004": "NA",
+      "_2005": 0,
+      "_2006": "NA",
+      "_2007": 0,
+      "_2008": "NA",
+      "_2009": "NA"
+    }
+  ],
+  "api_filters": [
+    "_2002",
+    "_2003",
+    "_2004",
+    "_2005",
+    "_2006",
+    "_2007",
+    "_2008",
+    "_2009",
+    "name_of_crop"
+  ]
+}

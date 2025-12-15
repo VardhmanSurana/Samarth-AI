@@ -1,0 +1,93 @@
+{
+  "resource_id": "93ce070d-1ea1-4a75-a347-7357f2a3e2b3",
+  "title": "State-wise Percentage Distribution of Number of Operational Holdings for All Social Groups during 2005-06 and 2010-11",
+  "description": "This API provides the state-wise percentage distribution of agricultural operational holdings across different farm sizes (marginal, small, semi-medium, medium, large) for all social groups in India. Data is available for the agricultural census years 2005-06 and 2010-11, and can be filtered by specific Indian states/UTs and individual holding size categories for each census period.",
+  "domain": "agriculture",
+  "org": "",
+  "date_created": null,
+  "date_updated": "2018-11-30T03:33:48+00:00",
+  "filter_mapping": {
+    "state": "states__ut"
+  },
+  "filters": {
+    "_s_no_": {},
+    "agriculture_census_2005_06___large": {},
+    "agriculture_census_2005_06___marginal": {},
+    "agriculture_census_2005_06___medium": {},
+    "agriculture_census_2005_06___semi_medium": {},
+    "agriculture_census_2005_06___small": {},
+    "agriculture_census_2010_11___large": {},
+    "agriculture_census_2010_11___marginal": {},
+    "agriculture_census_2010_11___medium": {},
+    "agriculture_census_2010_11___semi_medium": {},
+    "agriculture_census_2010_11___small": {},
+    "states__ut": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [],
+    "has_state_filter": true,
+    "has_district_filter": false,
+    "has_crop_filter": false,
+    "has_temporal_filter": false,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "_s_no_": "1",
+      "states__ut": "A & N Islands",
+      "agriculture_census_2005_06___marginal": "41.61",
+      "agriculture_census_2005_06___small": "18.27",
+      "agriculture_census_2005_06___semi_medium": "25.48",
+      "agriculture_census_2005_06___medium": "14.29",
+      "agriculture_census_2005_06___large": "0.35",
+      "agriculture_census_2010_11___marginal": "39.19",
+      "agriculture_census_2010_11___small": "20.46",
+      "agriculture_census_2010_11___semi_medium": "26.58",
+      "agriculture_census_2010_11___medium": "13.49",
+      "agriculture_census_2010_11___large": "0.28"
+    },
+    {
+      "_s_no_": "2",
+      "states__ut": "Andhra Pradesh",
+      "agriculture_census_2005_06___marginal": "61.59",
+      "agriculture_census_2005_06___small": "21.91",
+      "agriculture_census_2005_06___semi_medium": "11.99",
+      "agriculture_census_2005_06___medium": "4.05",
+      "agriculture_census_2005_06___large": "0.47",
+      "agriculture_census_2010_11___marginal": "63.94",
+      "agriculture_census_2010_11___small": "22.15",
+      "agriculture_census_2010_11___semi_medium": "10.62",
+      "agriculture_census_2010_11___medium": "3.02",
+      "agriculture_census_2010_11___large": "0.27"
+    },
+    {
+      "_s_no_": "3",
+      "states__ut": "Arunachal Pradesh",
+      "agriculture_census_2005_06___marginal": "20.33",
+      "agriculture_census_2005_06___small": "23.11",
+      "agriculture_census_2005_06___semi_medium": "28.06",
+      "agriculture_census_2005_06___medium": "24.61",
+      "agriculture_census_2005_06___large": "3.88",
+      "agriculture_census_2010_11___marginal": "19.63",
+      "agriculture_census_2010_11___small": "17.69",
+      "agriculture_census_2010_11___semi_medium": "31.14",
+      "agriculture_census_2010_11___medium": "25.56",
+      "agriculture_census_2010_11___large": "5.97"
+    }
+  ],
+  "api_filters": [
+    "_s_no_",
+    "agriculture_census_2005_06___large",
+    "agriculture_census_2005_06___marginal",
+    "agriculture_census_2005_06___medium",
+    "agriculture_census_2005_06___semi_medium",
+    "agriculture_census_2005_06___small",
+    "agriculture_census_2010_11___large",
+    "agriculture_census_2010_11___marginal",
+    "agriculture_census_2010_11___medium",
+    "agriculture_census_2010_11___semi_medium",
+    "agriculture_census_2010_11___small",
+    "states__ut"
+  ]
+}

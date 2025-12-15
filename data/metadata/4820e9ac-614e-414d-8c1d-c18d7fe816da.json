@@ -1,0 +1,65 @@
+{
+  "resource_id": "4820e9ac-614e-414d-8c1d-c18d7fe816da",
+  "title": "Rainfall in South Peninsula and its departure from normal for Monsoon Session from 1901 to 2019",
+  "description": "This API provides historical monsoon rainfall data and its departure from normal for the South Peninsula of India, covering the period from 1901 to 2019. Users can retrieve monthly rainfall totals for June, July, August, and September, or the cumulative June-September monsoon total, by filtering on specific months or the entire season.",
+  "domain": "climate",
+  "org": "",
+  "date_created": "2021-05-24T11:10:16+00:00",
+  "date_updated": "2021-05-24T11:10:47+00:00",
+  "filter_mapping": {
+    "year": "year"
+  },
+  "filters": {
+    "aug": {},
+    "jul": {},
+    "jun": {},
+    "jun_sep": {},
+    "sep": {},
+    "year": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "climate"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": false,
+    "has_temporal_filter": true,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "year": 1901,
+      "jun": 155.8,
+      "jul": 197.6,
+      "aug": 147.4,
+      "sep": 138.1,
+      "jun_sep": 638.9
+    },
+    {
+      "year": 1902,
+      "jun": 117.6,
+      "jul": 212,
+      "aug": 165.1,
+      "sep": 196.3,
+      "jun_sep": 691
+    },
+    {
+      "year": 1903,
+      "jun": 140,
+      "jul": 300.3,
+      "aug": 212.7,
+      "sep": 211.4,
+      "jun_sep": 864.3
+    }
+  ],
+  "api_filters": [
+    "aug",
+    "jul",
+    "jun",
+    "jun_sep",
+    "sep",
+    "year"
+  ]
+}

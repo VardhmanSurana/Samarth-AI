@@ -1,0 +1,91 @@
+{
+  "resource_id": "9ef84268-d588-465a-a308-a864a43d0070",
+  "title": "Current Daily Price of Various Commodities from Various Markets (Mandi)",
+  "description": "This API provides current daily minimum, maximum, and modal prices for various agricultural commodities across different markets (mandis) in India. Users can query this data by state, district, market, commodity, grade, and specific arrival dates. It's ideal for tracking daily price fluctuations and market trends at a granular level across Indian states.",
+  "domain": "agriculture",
+  "org": "",
+  "date_created": "2021-08-02T21:19:28+00:00",
+  "date_updated": "2025-10-30T06:00:36+00:00",
+  "filter_mapping": {
+    "state": "state",
+    "district": "district",
+    "crop": "commodity",
+    "variety": "variety",
+    "market": "market",
+    "date": "arrival_date",
+    "price": "modal_price"
+  },
+  "filters": {
+    "arrival_date": {},
+    "commodity": {},
+    "district": {},
+    "grade": {},
+    "market": {},
+    "max_price": {},
+    "min_price": {},
+    "modal_price": {},
+    "state": {},
+    "variety": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "market_price"
+    ],
+    "has_state_filter": true,
+    "has_district_filter": true,
+    "has_crop_filter": true,
+    "has_temporal_filter": true,
+    "has_price_filter": true
+  },
+  "sample_records": [
+    {
+      "state": "Andhra Pradesh",
+      "district": "Chittor",
+      "market": "Madanapalli",
+      "commodity": "Tomato",
+      "variety": "Local",
+      "grade": "FAQ",
+      "arrival_date": "30/10/2025",
+      "min_price": "1900",
+      "max_price": "2300",
+      "modal_price": "2200"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Chittor",
+      "market": "Vayalapadu",
+      "commodity": "Tomato",
+      "variety": "Hybrid",
+      "grade": "FAQ",
+      "arrival_date": "30/10/2025",
+      "min_price": "1800",
+      "max_price": "2200",
+      "modal_price": "2000"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "East Godavari",
+      "market": "Ambajipeta",
+      "commodity": "Banana",
+      "variety": "Banana - Ripe",
+      "grade": "Medium",
+      "arrival_date": "30/10/2025",
+      "min_price": "800",
+      "max_price": "1680",
+      "modal_price": "1240"
+    }
+  ],
+  "api_filters": [
+    "arrival_date",
+    "commodity",
+    "district",
+    "grade",
+    "market",
+    "max_price",
+    "min_price",
+    "modal_price",
+    "state",
+    "variety"
+  ]
+}

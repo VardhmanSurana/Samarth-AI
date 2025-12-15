@@ -1,0 +1,65 @@
+{
+  "resource_id": "40e1b431-eae6-4ab2-8587-b8ddbdd6bf1c",
+  "title": "Rainfall in Central India and its departure from normal for Monsoon session from 1901 to 2019",
+  "description": "This API provides historical rainfall data for Central India, detailing monthly (June, July, August, September) and seasonal (June-September) totals, along with their departure from normal. Users can query this data for the monsoon sessions spanning from 1901 to 2019, utilizing filters for specific months or the entire monsoon period.",
+  "domain": "climate",
+  "org": "",
+  "date_created": "2021-05-24T11:12:17+00:00",
+  "date_updated": "2021-05-24T11:12:33+00:00",
+  "filter_mapping": {
+    "year": "year"
+  },
+  "filters": {
+    "aug": {},
+    "jul": {},
+    "jun": {},
+    "jun_sept": {},
+    "sept": {},
+    "year": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "climate"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": false,
+    "has_temporal_filter": true,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "year": 1901,
+      "jun": 99.9,
+      "jul": 287.4,
+      "aug": 338.2,
+      "sept": 109.4,
+      "jun_sept": 834.9
+    },
+    {
+      "year": 1902,
+      "jun": 63.2,
+      "jul": 332.4,
+      "aug": 228.2,
+      "sept": 211.9,
+      "jun_sept": 835.7
+    },
+    {
+      "year": 1903,
+      "jun": 94.7,
+      "jul": 379.7,
+      "aug": 281.2,
+      "sept": 207.3,
+      "jun_sept": 962.9
+    }
+  ],
+  "api_filters": [
+    "aug",
+    "jul",
+    "jun",
+    "jun_sept",
+    "sept",
+    "year"
+  ]
+}

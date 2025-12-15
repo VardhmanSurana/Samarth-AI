@@ -1,0 +1,70 @@
+{
+  "resource_id": "1467e3cc-6804-4664-85e0-4424b56fcba5",
+  "title": "Number of horticultural crops varieties released during 2011-2012",
+  "description": "This API provides data on the number of horticultural crop varieties released across India during the 2011-2012 period. Users can query the total number of varieties, or filter by specific `crop` types (e.g., Potato) or `crops_groups` (e.g., Vegetable Crops). The data includes counts for `selections`, `hybrids`, `mutants`, and `other` categories of released varieties.",
+  "domain": "agriculture",
+  "org": "",
+  "date_created": "2017-05-25T10:54:26+00:00",
+  "date_updated": "2018-11-30T04:18:28+00:00",
+  "filter_mapping": {
+    "crop": "crop"
+  },
+  "filters": {
+    "_total": {},
+    "crop": {},
+    "crops_groups": {},
+    "hybrids": {},
+    "mutants": {},
+    "other": {},
+    "selections": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "production"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": true,
+    "has_temporal_filter": false,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "crops_groups": "Vegetable Crops",
+      "crop": "Potato",
+      "selections": "NA",
+      "hybrids": "1",
+      "mutants": "NA",
+      "other": "2",
+      "_total": "3"
+    },
+    {
+      "crops_groups": "Vegetable Crops",
+      "crop": "Chillies",
+      "selections": "2",
+      "hybrids": "NA",
+      "mutants": "NA",
+      "other": "NA",
+      "_total": "2"
+    },
+    {
+      "crops_groups": "Vegetable Crops",
+      "crop": "Bottle gourd",
+      "selections": "1",
+      "hybrids": "1",
+      "mutants": "NA",
+      "other": "NA",
+      "_total": "2"
+    }
+  ],
+  "api_filters": [
+    "_total",
+    "crop",
+    "crops_groups",
+    "hybrids",
+    "mutants",
+    "other",
+    "selections"
+  ]
+}

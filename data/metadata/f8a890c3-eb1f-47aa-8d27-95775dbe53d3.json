@@ -1,0 +1,53 @@
+{
+  "resource_id": "f8a890c3-eb1f-47aa-8d27-95775dbe53d3",
+  "title": "Number of horticultural crops varieties released during 2012-2013",
+  "description": "This API provides data on the number of new horticultural crop varieties released across India during the 2012-2013 period. Users can query this dataset to find the count of released varieties for specific horticulture crops (e.g., Temperate Fruits and Vegetables) and their respective varieties (e.g., Apple).",
+  "domain": "agriculture",
+  "org": "",
+  "date_created": "2017-08-18T09:39:50+00:00",
+  "date_updated": "2018-05-25T13:06:43+00:00",
+  "filter_mapping": {},
+  "filters": {
+    "horticulture_crops": {},
+    "number": {},
+    "varieties": {},
+    "varieties_released_during_2012_13": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "production"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": false,
+    "has_temporal_filter": false,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "horticulture_crops": "Temperate Fruits and Vegetables",
+      "varieties": "Apple",
+      "number": "1",
+      "varieties_released_during_2012_13": "CITH-Lodh-Apple-1"
+    },
+    {
+      "horticulture_crops": "Temperate Fruits and Vegetables",
+      "varieties": "Walnut",
+      "number": "5",
+      "varieties_released_during_2012_13": "CITH-Walnut -6, CITH-Walnut -7, CITH-Walnut -8, CITH-Walnut -9, CITH-Walnut-10"
+    },
+    {
+      "horticulture_crops": "Temperate Fruits and Vegetables",
+      "varieties": "Cherry",
+      "number": "2",
+      "varieties_released_during_2012_13": "CITH-Cherry-1, CITH-Cherry-2"
+    }
+  ],
+  "api_filters": [
+    "horticulture_crops",
+    "number",
+    "varieties",
+    "varieties_released_during_2012_13"
+  ]
+}

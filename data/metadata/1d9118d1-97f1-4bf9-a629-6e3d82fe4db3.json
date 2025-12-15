@@ -1,0 +1,68 @@
+{
+  "resource_id": "1d9118d1-97f1-4bf9-a629-6e3d82fe4db3",
+  "title": "Number of horticultural crops varieties released during 1951-2009",
+  "description": "This API provides data on the number of horticultural crop varieties released across India between 1951 and 2009. Users can filter queries by `crop_groups` (e.g., Vegetable Crops), specific `crops` (e.g., Potato), and also specifically for `hybrids` or `mutants`. The API returns detailed counts for `selections`, `hybrids`, `mutants`, and `others` variety types.",
+  "domain": "agriculture",
+  "org": "",
+  "date_created": "2017-08-18T15:42:52+00:00",
+  "date_updated": "2018-11-30T01:08:34+00:00",
+  "filter_mapping": {},
+  "filters": {
+    "_total": {},
+    "crop_groups": {},
+    "crops": {},
+    "hybrids": {},
+    "mutants": {},
+    "others": {},
+    "selections": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "production"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": false,
+    "has_temporal_filter": false,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "crop_groups": "Vegetable Crops",
+      "crops": "Potato",
+      "selections": "2",
+      "hybrids": "48",
+      "mutants": "NA",
+      "others": "NA",
+      "_total": "50"
+    },
+    {
+      "crop_groups": "Vegetable Crops",
+      "crops": "Cassava",
+      "selections": "4",
+      "hybrids": "7",
+      "mutants": "NA",
+      "others": "2",
+      "_total": "13"
+    },
+    {
+      "crop_groups": "Vegetable Crops",
+      "crops": "Sweet potato",
+      "selections": "23",
+      "hybrids": "7",
+      "mutants": "NA",
+      "others": "NA",
+      "_total": "30"
+    }
+  ],
+  "api_filters": [
+    "_total",
+    "crop_groups",
+    "crops",
+    "hybrids",
+    "mutants",
+    "others",
+    "selections"
+  ]
+}

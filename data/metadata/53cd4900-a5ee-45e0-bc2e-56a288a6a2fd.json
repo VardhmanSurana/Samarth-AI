@@ -1,0 +1,70 @@
+{
+  "resource_id": "53cd4900-a5ee-45e0-bc2e-56a288a6a2fd",
+  "title": "List of field crops varieties hybrids released and notified during 2008-2011",
+  "description": "This API provides a catalog of specific field crop varieties and hybrids released and notified across India. It details varieties by crop type (e.g., CEREAL CROPS) and name (e.g., Wheat) for each year from 2008 to 2012. Users can query this data by `type_of_crops` and `name_of_crop` to identify relevant varieties.",
+  "domain": "agriculture",
+  "org": "",
+  "date_created": "2017-08-16T04:21:18+00:00",
+  "date_updated": "2018-05-25T13:06:34+00:00",
+  "filter_mapping": {
+    "crop": "name_of_crop"
+  },
+  "filters": {
+    "__2008": {},
+    "__2009": {},
+    "__2010": {},
+    "__2011": {},
+    "__2012": {},
+    "name_of_crop": {},
+    "type_of_crops": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "production"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": true,
+    "has_temporal_filter": false,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "type_of_crops": "CEREAL CROPS",
+      "name_of_crop": "Wheat",
+      "__2008": "Pusa Wheat-111 (HD-2932)",
+      "__2009": "MACS 2971",
+      "__2010": "MPO(JW)  1215 (MPO 1215)",
+      "__2011": "DPW 621-50 (PBW 621 & DBW 50)",
+      "__2012": "PBW 644"
+    },
+    {
+      "type_of_crops": "CEREAL CROPS",
+      "name_of_crop": "Wheat",
+      "__2008": "VL Gehun 892",
+      "__2009": "Ratan(CG 5016)*",
+      "__2010": "MACS 6222",
+      "__2011": "WH 1080",
+      "__2012": "UAS-428 (Durum)"
+    },
+    {
+      "type_of_crops": "CEREAL CROPS",
+      "name_of_crop": "Wheat",
+      "__2008": "W H-1021",
+      "__2009": "WH 1025*",
+      "__2010": "PDW 314",
+      "__2011": "MP 3288 (JW 3288)",
+      "__2012": "TL  2969  (Triticale)"
+    }
+  ],
+  "api_filters": [
+    "__2008",
+    "__2009",
+    "__2010",
+    "__2011",
+    "__2012",
+    "name_of_crop",
+    "type_of_crops"
+  ]
+}

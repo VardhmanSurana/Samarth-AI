@@ -1,0 +1,90 @@
+{
+  "resource_id": "caeaed51-7953-465f-8eb1-16f063029d51",
+  "title": "Seasonal and Annual Minimum / Maximum Temperature Series from 1901 to 2019",
+  "description": "This API provides historical seasonal and annual minimum and maximum temperature series for India, spanning from 1901 to 2019. Users can query for specific periods, including annual, Jan-Feb (winter), and Jun-Sep (monsoon) minimum or maximum temperatures.",
+  "domain": "climate",
+  "org": "",
+  "date_created": "2022-11-20T08:37:56+00:00",
+  "date_updated": "2022-11-20T13:08:27+00:00",
+  "filter_mapping": {
+    "year": "year"
+  },
+  "filters": {
+    "annual___max": {},
+    "annual___min": {},
+    "jan_feb___max": {},
+    "jan_feb___min": {},
+    "jun_sep___max": {},
+    "jun_sep___min": {},
+    "mar_may___max": {},
+    "mar_may___min": {},
+    "oct_dec___max": {},
+    "oct_dec___min": {},
+    "year": {}
+  },
+  "learned_mappings": {},
+  "rag_metadata": {
+    "keywords": [
+      "climate"
+    ],
+    "has_state_filter": false,
+    "has_district_filter": false,
+    "has_crop_filter": false,
+    "has_temporal_filter": true,
+    "has_price_filter": false
+  },
+  "sample_records": [
+    {
+      "year": 1901,
+      "annual___min": 19.51,
+      "annual___max": 28.96,
+      "jan_feb___min": 14.16,
+      "jan_feb___max": 23.27,
+      "mar_may___min": 20.67,
+      "mar_may___max": 31.46,
+      "jun_sep___min": 23.38,
+      "jun_sep___max": 31.27,
+      "oct_dec___min": 16.59,
+      "oct_dec___max": 27.25
+    },
+    {
+      "year": 1902,
+      "annual___min": 19.44,
+      "annual___max": 29.22,
+      "jan_feb___min": 13.64,
+      "jan_feb___max": 25.75,
+      "mar_may___min": 21.12,
+      "mar_may___max": 31.76,
+      "jun_sep___min": 23.28,
+      "jun_sep___max": 31.09,
+      "oct_dec___min": 16.5,
+      "oct_dec___max": 26.49
+    },
+    {
+      "year": 1903,
+      "annual___min": 19.25,
+      "annual___max": 28.47,
+      "jan_feb___min": 13.87,
+      "jan_feb___max": 24.24,
+      "mar_may___min": 20.25,
+      "mar_may___max": 30.71,
+      "jun_sep___min": 23.4,
+      "jun_sep___max": 30.92,
+      "oct_dec___min": 16.29,
+      "oct_dec___max": 26.26
+    }
+  ],
+  "api_filters": [
+    "annual___max",
+    "annual___min",
+    "jan_feb___max",
+    "jan_feb___min",
+    "jun_sep___max",
+    "jun_sep___min",
+    "mar_may___max",
+    "mar_may___min",
+    "oct_dec___max",
+    "oct_dec___min",
+    "year"
+  ]
+}

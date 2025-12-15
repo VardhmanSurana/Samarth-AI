@@ -1,0 +1,37 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+# Specific to pyenv
+.python-version
+
+# IDE-specific files
+.vscode/
+
+# Project-specific ignored files and directories
+api_dev.py
+api_production.py
+apis_catalog.csv
+apis_summary.csv
+datasets_samples.csv
+datasets.db
+entity_values_paginated.json
+filtered_metadata.parquet
+.pytest_cache/
+chroma_db/
+dataset_samples/
+logs/
+
+# Node.js specific ignores for agent-chat-ui
+agent-chat-ui/node_modules/
+agent-chat-ui/package-lock.json
